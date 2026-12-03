@@ -1,97 +1,95 @@
 {
- "erstellt_utc": "2026-12-03T11:29:17Z",
+ "erstellt_utc": "2026-12-03T11:31:05Z",
  "watchlist_quelle": "Google Sheet",
- "anzahl_titel": 146,
+ "anzahl_titel": 148,
  "ohne_daten": [
-  "ROG.SW",
-  "BC.MI",
-  "MMC"
+  "ROG.SW"
  ],
  "unbekannte_namen_im_sheet": [],
  "titel": {
   "ABBN.SW": {
    "datum": "2026-12-03",
-   "kurs": 71.08,
+   "kurs": 71.14,
    "kurs_vortag": 70.32,
    "sma50": 72.59,
-   "sma200": 76.48,
-   "abstand_sma50_pct": -2.08,
-   "abstand_sma200_pct": -7.07,
+   "sma200": 76.49,
+   "abstand_sma50_pct": -2.0,
+   "abstand_sma200_pct": -6.99,
    "sma50_ueber_sma200": false,
-   "rsi14": 54.8,
+   "rsi14": 54.9,
    "hoch_52w": 88.56,
    "tief_52w": 56.19,
-   "perf_1m_pct": 0.88,
-   "perf_3m_pct": -10.03,
-   "perf_6m_pct": -10.7,
-   "perf_12m_pct": 26.06,
+   "perf_1m_pct": 0.97,
+   "perf_3m_pct": -9.95,
+   "perf_6m_pct": -10.63,
+   "perf_12m_pct": 26.17,
    "signale": [],
    "name": "ABB",
-   "momentum_rang_3m": 129
+   "momentum_rang_3m": 131
   },
   "AD.AS": {
    "datum": "2026-12-03",
-   "kurs": 35.36,
+   "kurs": 35.35,
    "kurs_vortag": 35.3,
    "sma50": 33.5,
    "sma200": 35.28,
-   "abstand_sma50_pct": 5.55,
-   "abstand_sma200_pct": 0.22,
+   "abstand_sma50_pct": 5.53,
+   "abstand_sma200_pct": 0.19,
    "sma50_ueber_sma200": false,
-   "rsi14": 58.4,
+   "rsi14": 58.3,
    "hoch_52w": 41.14,
    "tief_52w": 30.56,
-   "perf_1m_pct": 3.12,
-   "perf_3m_pct": 13.7,
-   "perf_6m_pct": -0.78,
-   "perf_12m_pct": 4.94,
+   "perf_1m_pct": 3.09,
+   "perf_3m_pct": 13.67,
+   "perf_6m_pct": -0.8,
+   "perf_12m_pct": 4.91,
    "signale": [
     "KURS_UEBER_200T"
    ],
    "name": "Ahold Delhaize",
-   "momentum_rang_3m": 29
+   "momentum_rang_3m": 30
   },
   "AI.PA": {
    "datum": "2026-12-03",
-   "kurs": 195.06,
+   "kurs": 195.0,
    "kurs_vortag": 193.32,
    "sma50": 180.39,
    "sma200": 169.07,
-   "abstand_sma50_pct": 8.13,
-   "abstand_sma200_pct": 15.37,
+   "abstand_sma50_pct": 8.1,
+   "abstand_sma200_pct": 15.34,
    "sma50_ueber_sma200": true,
-   "rsi14": 74.6,
+   "rsi14": 74.5,
    "hoch_52w": 193.32,
    "tief_52w": 138.56,
-   "perf_1m_pct": 4.11,
-   "perf_3m_pct": 14.23,
-   "perf_6m_pct": 16.3,
-   "perf_12m_pct": 35.69,
+   "perf_1m_pct": 4.08,
+   "perf_3m_pct": 14.2,
+   "perf_6m_pct": 16.27,
+   "perf_12m_pct": 35.65,
    "signale": [
     "NEUES_52W_HOCH"
    ],
    "name": "Air Liquide",
-   "momentum_rang_3m": 28
+   "momentum_rang_3m": 29
   },
   "ALV.DE": {
    "datum": "2026-12-03",
-   "kurs": 467.6,
+   "kurs": 467.7,
    "kurs_vortag": 470.0,
    "sma50": 442.66,
    "sma200": 407.55,
-   "abstand_sma50_pct": 5.63,
-   "abstand_sma200_pct": 14.73,
+   "abstand_sma50_pct": 5.66,
+   "abstand_sma200_pct": 14.76,
    "sma50_ueber_sma200": true,
-   "rsi14": 59.5,
+   "rsi14": 59.6,
    "hoch_52w": 477.2,
    "tief_52w": 329.06,
-   "perf_1m_pct": 2.01,
-   "perf_3m_pct": 4.51,
-   "perf_6m_pct": 22.57,
-   "perf_12m_pct": 33.35,
+   "perf_1m_pct": 2.03,
+   "perf_3m_pct": 4.54,
+   "perf_6m_pct": 22.6,
+   "perf_12m_pct": 33.38,
    "signale": [],
    "name": "Allianz",
-   "momentum_rang_3m": 78
+   "momentum_rang_3m": 80
   },
   "GOOGL": {
    "datum": "2026-12-02",
@@ -111,7 +109,7 @@
    "perf_12m_pct": -7.15,
    "signale": [],
    "name": "Alphabet",
-   "momentum_rang_3m": 133
+   "momentum_rang_3m": 135
   },
   "ASML.AS": {
    "datum": "2026-12-03",
@@ -131,46 +129,46 @@
    "perf_12m_pct": 28.04,
    "signale": [],
    "name": "ASML",
-   "momentum_rang_3m": 140
+   "momentum_rang_3m": 142
   },
   "ASSA-B.ST": {
    "datum": "2026-12-03",
-   "kurs": 404.4,
+   "kurs": 404.5,
    "kurs_vortag": 401.8,
    "sma50": 373.83,
    "sma200": 352.26,
-   "abstand_sma50_pct": 8.18,
-   "abstand_sma200_pct": 14.8,
+   "abstand_sma50_pct": 8.2,
+   "abstand_sma200_pct": 14.83,
    "sma50_ueber_sma200": true,
-   "rsi14": 67.7,
+   "rsi14": 67.8,
    "hoch_52w": 401.8,
    "tief_52w": 315.56,
-   "perf_1m_pct": 2.26,
-   "perf_3m_pct": 16.16,
-   "perf_6m_pct": 23.63,
-   "perf_12m_pct": 15.39,
+   "perf_1m_pct": 2.29,
+   "perf_3m_pct": 16.19,
+   "perf_6m_pct": 23.66,
+   "perf_12m_pct": 15.42,
    "signale": [
     "NEUES_52W_HOCH"
    ],
    "name": "Assa Abloy",
-   "momentum_rang_3m": 23
+   "momentum_rang_3m": 22
   },
   "AZN.L": {
    "datum": "2026-12-03",
-   "kurs": 14486.2,
+   "kurs": 14480.2,
    "kurs_vortag": 14394.0,
-   "sma50": 13149.68,
-   "sma200": 13390.28,
-   "abstand_sma50_pct": 10.16,
-   "abstand_sma200_pct": 8.18,
+   "sma50": 13149.56,
+   "sma200": 13390.25,
+   "abstand_sma50_pct": 10.12,
+   "abstand_sma200_pct": 8.14,
    "sma50_ueber_sma200": false,
-   "rsi14": 68.5,
+   "rsi14": 68.4,
    "hoch_52w": 15540.97,
    "tief_52w": 11460.0,
-   "perf_1m_pct": 3.3,
-   "perf_3m_pct": 20.3,
-   "perf_6m_pct": 6.27,
-   "perf_12m_pct": 7.21,
+   "perf_1m_pct": 3.25,
+   "perf_3m_pct": 20.25,
+   "perf_6m_pct": 6.23,
+   "perf_12m_pct": 7.17,
    "signale": [],
    "name": "AstraZeneca",
    "momentum_rang_3m": 10
@@ -193,44 +191,44 @@
    "perf_12m_pct": 27.04,
    "signale": [],
    "name": "AXA",
-   "momentum_rang_3m": 74
+   "momentum_rang_3m": 76
   },
   "BARC.L": {
    "datum": "2026-12-03",
-   "kurs": 411.5,
+   "kurs": 411.56,
    "kurs_vortag": 417.0,
    "sma50": 425.66,
    "sma200": 455.33,
-   "abstand_sma50_pct": -3.33,
-   "abstand_sma200_pct": -9.63,
+   "abstand_sma50_pct": -3.31,
+   "abstand_sma200_pct": -9.61,
    "sma50_ueber_sma200": false,
-   "rsi14": 46.4,
+   "rsi14": 46.5,
    "hoch_52w": 530.34,
    "tief_52w": 373.86,
-   "perf_1m_pct": -5.34,
-   "perf_3m_pct": -17.64,
-   "perf_6m_pct": -8.13,
-   "perf_12m_pct": -6.29,
+   "perf_1m_pct": -5.32,
+   "perf_3m_pct": -17.63,
+   "perf_6m_pct": -8.11,
+   "perf_12m_pct": -6.27,
    "signale": [],
    "name": "Barclays",
-   "momentum_rang_3m": 139
+   "momentum_rang_3m": 141
   },
   "CAP.PA": {
    "datum": "2026-12-03",
-   "kurs": 121.7,
+   "kurs": 121.55,
    "kurs_vortag": 121.4,
    "sma50": 119.49,
    "sma200": 104.92,
-   "abstand_sma50_pct": 1.85,
-   "abstand_sma200_pct": 16.0,
+   "abstand_sma50_pct": 1.73,
+   "abstand_sma200_pct": 15.85,
    "sma50_ueber_sma200": true,
-   "rsi14": 51.8,
+   "rsi14": 51.5,
    "hoch_52w": 147.12,
    "tief_52w": 86.06,
-   "perf_1m_pct": -6.02,
-   "perf_3m_pct": 15.79,
-   "perf_6m_pct": 22.19,
-   "perf_12m_pct": -13.43,
+   "perf_1m_pct": -6.14,
+   "perf_3m_pct": 15.65,
+   "perf_6m_pct": 22.04,
+   "perf_12m_pct": -13.54,
    "signale": [],
    "name": "Capgemini",
    "momentum_rang_3m": 24
@@ -253,47 +251,47 @@
    "perf_12m_pct": 35.87,
    "signale": [],
    "name": "Cisco",
-   "momentum_rang_3m": 122
+   "momentum_rang_3m": 124
   },
   "CPG.L": {
    "datum": "2026-12-03",
-   "kurs": 36.27,
+   "kurs": 36.22,
    "kurs_vortag": 36.08,
    "sma50": 32.94,
    "sma200": 31.26,
-   "abstand_sma50_pct": 10.11,
-   "abstand_sma200_pct": 16.01,
+   "abstand_sma50_pct": 9.96,
+   "abstand_sma200_pct": 15.85,
    "sma50_ueber_sma200": true,
-   "rsi14": 68.3,
+   "rsi14": 68.0,
    "hoch_52w": 36.29,
    "tief_52w": 27.02,
-   "perf_1m_pct": 5.59,
-   "perf_3m_pct": 17.19,
-   "perf_6m_pct": 11.29,
-   "perf_12m_pct": 17.01,
+   "perf_1m_pct": 5.44,
+   "perf_3m_pct": 17.03,
+   "perf_6m_pct": 11.14,
+   "perf_12m_pct": 16.85,
    "signale": [],
    "name": "Compass Group",
-   "momentum_rang_3m": 19
+   "momentum_rang_3m": 20
   },
   "DB1.DE": {
    "datum": "2026-12-03",
-   "kurs": 311.9,
+   "kurs": 311.8,
    "kurs_vortag": 321.7,
    "sma50": 310.21,
    "sma200": 269.43,
-   "abstand_sma50_pct": 0.55,
-   "abstand_sma200_pct": 15.76,
+   "abstand_sma50_pct": 0.51,
+   "abstand_sma200_pct": 15.73,
    "sma50_ueber_sma200": true,
-   "rsi14": 45.3,
+   "rsi14": 45.2,
    "hoch_52w": 330.4,
    "tief_52w": 199.82,
-   "perf_1m_pct": -2.13,
-   "perf_3m_pct": 11.99,
-   "perf_6m_pct": 26.38,
-   "perf_12m_pct": 43.92,
+   "perf_1m_pct": -2.17,
+   "perf_3m_pct": 11.96,
+   "perf_6m_pct": 26.34,
+   "perf_12m_pct": 43.87,
    "signale": [],
    "name": "Deutsche Börse",
-   "momentum_rang_3m": 47
+   "momentum_rang_3m": 49
   },
   "EOAN.DE": {
    "datum": "2026-12-03",
@@ -313,7 +311,7 @@
    "perf_12m_pct": 27.09,
    "signale": [],
    "name": "E.ON",
-   "momentum_rang_3m": 59
+   "momentum_rang_3m": 60
   },
   "ENEL.MI": {
    "datum": "2026-12-03",
@@ -321,19 +319,19 @@
    "kurs_vortag": 9.89,
    "sma50": 9.32,
    "sma200": 9.44,
-   "abstand_sma50_pct": 6.45,
-   "abstand_sma200_pct": 5.09,
+   "abstand_sma50_pct": 6.42,
+   "abstand_sma200_pct": 5.06,
    "sma50_ueber_sma200": false,
-   "rsi14": 66.3,
+   "rsi14": 66.2,
    "hoch_52w": 10.04,
    "tief_52w": 8.2,
-   "perf_1m_pct": 2.52,
-   "perf_3m_pct": 10.29,
-   "perf_6m_pct": 6.0,
-   "perf_12m_pct": 18.33,
+   "perf_1m_pct": 2.49,
+   "perf_3m_pct": 10.26,
+   "perf_6m_pct": 5.97,
+   "perf_12m_pct": 18.29,
    "signale": [],
    "name": "Enel",
-   "momentum_rang_3m": 53
+   "momentum_rang_3m": 54
   },
   "FRE.DE": {
    "datum": "2026-12-03",
@@ -373,27 +371,27 @@
    "perf_12m_pct": 25.66,
    "signale": [],
    "name": "GEA Group",
-   "momentum_rang_3m": 57
+   "momentum_rang_3m": 58
   },
   "HNR1.DE": {
    "datum": "2026-12-03",
-   "kurs": 294.6,
+   "kurs": 294.4,
    "kurs_vortag": 295.2,
    "sma50": 281.7,
    "sma200": 255.93,
-   "abstand_sma50_pct": 4.58,
-   "abstand_sma200_pct": 15.11,
+   "abstand_sma50_pct": 4.51,
+   "abstand_sma200_pct": 15.03,
    "sma50_ueber_sma200": true,
-   "rsi14": 54.4,
+   "rsi14": 54.1,
    "hoch_52w": 306.4,
    "tief_52w": 223.15,
-   "perf_1m_pct": -1.41,
-   "perf_3m_pct": 16.17,
-   "perf_6m_pct": 27.64,
-   "perf_12m_pct": 21.64,
+   "perf_1m_pct": -1.47,
+   "perf_3m_pct": 16.09,
+   "perf_6m_pct": 27.56,
+   "perf_12m_pct": 21.56,
    "signale": [],
    "name": "Hannover Rück",
-   "momentum_rang_3m": 22
+   "momentum_rang_3m": 23
   },
   "HD": {
    "datum": "2026-12-02",
@@ -413,27 +411,27 @@
    "perf_12m_pct": 2.54,
    "signale": [],
    "name": "Home Depot",
-   "momentum_rang_3m": 38
+   "momentum_rang_3m": 39
   },
   "HSBA.L": {
    "datum": "2026-12-03",
-   "kurs": 1279.2,
+   "kurs": 1279.4,
    "kurs_vortag": 1293.0,
-   "sma50": 1352.49,
+   "sma50": 1352.5,
    "sma200": 1390.78,
-   "abstand_sma50_pct": -5.42,
-   "abstand_sma200_pct": -8.02,
+   "abstand_sma50_pct": -5.4,
+   "abstand_sma200_pct": -8.01,
    "sma50_ueber_sma200": false,
    "rsi14": 45.6,
    "hoch_52w": 1597.2,
    "tief_52w": 1061.53,
-   "perf_1m_pct": -2.95,
-   "perf_3m_pct": -18.98,
-   "perf_6m_pct": -2.44,
-   "perf_12m_pct": 19.58,
+   "perf_1m_pct": -2.94,
+   "perf_3m_pct": -18.97,
+   "perf_6m_pct": -2.43,
+   "perf_12m_pct": 19.6,
    "signale": [],
    "name": "HSBC",
-   "momentum_rang_3m": 141
+   "momentum_rang_3m": 143
   },
   "ITX.MC": {
    "datum": "2026-12-03",
@@ -453,27 +451,27 @@
    "perf_12m_pct": 14.61,
    "signale": [],
    "name": "Inditex",
-   "momentum_rang_3m": 73
+   "momentum_rang_3m": 75
   },
   "INGA.AS": {
    "datum": "2026-12-03",
-   "kurs": 27.59,
+   "kurs": 27.58,
    "kurs_vortag": 28.17,
    "sma50": 29.24,
    "sma200": 27.28,
-   "abstand_sma50_pct": -5.65,
-   "abstand_sma200_pct": 1.12,
+   "abstand_sma50_pct": -5.66,
+   "abstand_sma200_pct": 1.1,
    "sma50_ueber_sma200": true,
    "rsi14": 43.5,
    "hoch_52w": 32.31,
    "tief_52w": 20.81,
-   "perf_1m_pct": -5.17,
-   "perf_3m_pct": -14.06,
-   "perf_6m_pct": 11.61,
-   "perf_12m_pct": 26.35,
+   "perf_1m_pct": -5.19,
+   "perf_3m_pct": -14.08,
+   "perf_6m_pct": 11.59,
+   "perf_12m_pct": 26.33,
    "signale": [],
    "name": "ING Groep",
-   "momentum_rang_3m": 134
+   "momentum_rang_3m": 136
   },
   "KLAC": {
    "datum": "2026-12-02",
@@ -493,24 +491,24 @@
    "perf_12m_pct": 27.66,
    "signale": [],
    "name": "KLA",
-   "momentum_rang_3m": 137
+   "momentum_rang_3m": 139
   },
   "KNEBV.HE": {
    "datum": "2026-12-03",
-   "kurs": 60.74,
+   "kurs": 60.76,
    "kurs_vortag": 60.26,
-   "sma50": 55.65,
+   "sma50": 55.66,
    "sma200": 53.37,
-   "abstand_sma50_pct": 9.14,
-   "abstand_sma200_pct": 13.8,
+   "abstand_sma50_pct": 9.17,
+   "abstand_sma200_pct": 13.84,
    "sma50_ueber_sma200": true,
-   "rsi14": 72.7,
+   "rsi14": 72.8,
    "hoch_52w": 62.1,
    "tief_52w": 46.72,
-   "perf_1m_pct": 4.11,
-   "perf_3m_pct": 19.29,
-   "perf_6m_pct": 20.66,
-   "perf_12m_pct": 6.78,
+   "perf_1m_pct": 4.15,
+   "perf_3m_pct": 19.32,
+   "perf_6m_pct": 20.7,
+   "perf_12m_pct": 6.81,
    "signale": [],
    "name": "Kone",
    "momentum_rang_3m": 14
@@ -556,7 +554,7 @@
    "perf_12m_pct": -1.28,
    "signale": [],
    "name": "Microsoft",
-   "momentum_rang_3m": 113
+   "momentum_rang_3m": 115
   },
   "MDLZ": {
    "datum": "2026-12-02",
@@ -576,27 +574,27 @@
    "perf_12m_pct": 22.94,
    "signale": [],
    "name": "Mondelez",
-   "momentum_rang_3m": 61
+   "momentum_rang_3m": 62
   },
   "MUV2.DE": {
    "datum": "2026-12-03",
-   "kurs": 580.6,
+   "kurs": 580.4,
    "kurs_vortag": 584.8,
-   "sma50": 556.06,
+   "sma50": 556.05,
    "sma200": 515.98,
-   "abstand_sma50_pct": 4.41,
-   "abstand_sma200_pct": 12.52,
+   "abstand_sma50_pct": 4.38,
+   "abstand_sma200_pct": 12.49,
    "sma50_ueber_sma200": true,
-   "rsi14": 53.9,
+   "rsi14": 53.8,
    "hoch_52w": 594.6,
    "tief_52w": 439.0,
-   "perf_1m_pct": -0.65,
-   "perf_3m_pct": 13.18,
-   "perf_6m_pct": 26.14,
-   "perf_12m_pct": 13.79,
+   "perf_1m_pct": -0.68,
+   "perf_3m_pct": 13.14,
+   "perf_6m_pct": 26.09,
+   "perf_12m_pct": 13.75,
    "signale": [],
    "name": "Munich Re",
-   "momentum_rang_3m": 32
+   "momentum_rang_3m": 34
   },
   "NN.AS": {
    "datum": "2026-12-03",
@@ -616,7 +614,7 @@
    "perf_12m_pct": 35.2,
    "signale": [],
    "name": "NN Group",
-   "momentum_rang_3m": 91
+   "momentum_rang_3m": 93
   },
   "PH": {
    "datum": "2026-12-02",
@@ -636,27 +634,27 @@
    "perf_12m_pct": 12.49,
    "signale": [],
    "name": "Parker-Hannifin",
-   "momentum_rang_3m": 94
+   "momentum_rang_3m": 96
   },
   "RKT.L": {
    "datum": "2026-12-03",
-   "kurs": 5702.0,
+   "kurs": 5700.0,
    "kurs_vortag": 5794.0,
-   "sma50": 5440.72,
-   "sma200": 5153.4,
-   "abstand_sma50_pct": 4.8,
-   "abstand_sma200_pct": 10.65,
+   "sma50": 5440.68,
+   "sma200": 5153.39,
+   "abstand_sma50_pct": 4.77,
+   "abstand_sma200_pct": 10.61,
    "sma50_ueber_sma200": true,
-   "rsi14": 54.5,
+   "rsi14": 54.4,
    "hoch_52w": 6509.36,
    "tief_52w": 4442.26,
-   "perf_1m_pct": 0.92,
-   "perf_3m_pct": 12.02,
-   "perf_6m_pct": 25.62,
-   "perf_12m_pct": -7.24,
+   "perf_1m_pct": 0.88,
+   "perf_3m_pct": 11.98,
+   "perf_6m_pct": 25.57,
+   "perf_12m_pct": -7.28,
    "signale": [],
    "name": "Reckitt Benckiser",
-   "momentum_rang_3m": 45
+   "momentum_rang_3m": 47
   },
   "ROL": {
    "datum": "2026-12-02",
@@ -676,67 +674,67 @@
    "perf_12m_pct": -37.01,
    "signale": [],
    "name": "Rollins",
-   "momentum_rang_3m": 67
+   "momentum_rang_3m": 69
   },
   "SAND.ST": {
    "datum": "2026-12-03",
-   "kurs": 342.6,
+   "kurs": 342.0,
    "kurs_vortag": 341.7,
-   "sma50": 354.16,
+   "sma50": 354.15,
    "sma200": 369.58,
-   "abstand_sma50_pct": -3.26,
-   "abstand_sma200_pct": -7.3,
+   "abstand_sma50_pct": -3.43,
+   "abstand_sma200_pct": -7.46,
    "sma50_ueber_sma200": false,
-   "rsi14": 48.3,
+   "rsi14": 47.9,
    "hoch_52w": 411.8,
    "tief_52w": 279.86,
-   "perf_1m_pct": -5.39,
-   "perf_3m_pct": -12.89,
-   "perf_6m_pct": -7.38,
-   "perf_12m_pct": 21.48,
+   "perf_1m_pct": -5.55,
+   "perf_3m_pct": -13.04,
+   "perf_6m_pct": -7.54,
+   "perf_12m_pct": 21.27,
    "signale": [],
    "name": "Sandvik",
-   "momentum_rang_3m": 131
+   "momentum_rang_3m": 133
   },
   "SU.PA": {
    "datum": "2026-12-03",
-   "kurs": 233.85,
+   "kurs": 234.0,
    "kurs_vortag": 232.95,
    "sma50": 247.92,
    "sma200": 265.8,
-   "abstand_sma50_pct": -5.68,
-   "abstand_sma200_pct": -12.02,
+   "abstand_sma50_pct": -5.62,
+   "abstand_sma200_pct": -11.97,
    "sma50_ueber_sma200": false,
-   "rsi14": 48.5,
+   "rsi14": 48.6,
    "hoch_52w": 311.0,
    "tief_52w": 216.65,
-   "perf_1m_pct": 0.99,
-   "perf_3m_pct": -20.86,
-   "perf_6m_pct": -9.25,
-   "perf_12m_pct": -0.04,
+   "perf_1m_pct": 1.06,
+   "perf_3m_pct": -20.81,
+   "perf_6m_pct": -9.2,
+   "perf_12m_pct": 0.03,
    "signale": [],
    "name": "Schneider Electric",
-   "momentum_rang_3m": 144
+   "momentum_rang_3m": 146
   },
   "SHL.DE": {
    "datum": "2026-12-03",
-   "kurs": 43.44,
+   "kurs": 43.43,
    "kurs_vortag": 43.25,
    "sma50": 41.76,
    "sma200": 38.06,
-   "abstand_sma50_pct": 4.01,
-   "abstand_sma200_pct": 14.13,
+   "abstand_sma50_pct": 3.99,
+   "abstand_sma200_pct": 14.11,
    "sma50_ueber_sma200": true,
-   "rsi14": 54.9,
+   "rsi14": 54.8,
    "hoch_52w": 45.95,
    "tief_52w": 33.4,
-   "perf_1m_pct": -3.14,
-   "perf_3m_pct": 12.48,
-   "perf_6m_pct": 23.76,
-   "perf_12m_pct": 4.3,
+   "perf_1m_pct": -3.17,
+   "perf_3m_pct": 12.45,
+   "perf_6m_pct": 23.73,
+   "perf_12m_pct": 4.28,
    "signale": [],
    "name": "Siemens Healthineers",
-   "momentum_rang_3m": 40
+   "momentum_rang_3m": 41
   },
   "SIKA.SW": {
    "datum": "2026-12-03",
@@ -756,27 +754,27 @@
    "perf_12m_pct": 26.25,
    "signale": [],
    "name": "Sika",
-   "momentum_rang_3m": 98
+   "momentum_rang_3m": 100
   },
   "TEL2-B.ST": {
    "datum": "2026-12-03",
-   "kurs": 162.1,
+   "kurs": 162.15,
    "kurs_vortag": 162.55,
    "sma50": 159.48,
    "sma200": 167.33,
-   "abstand_sma50_pct": 1.64,
-   "abstand_sma200_pct": -3.12,
+   "abstand_sma50_pct": 1.67,
+   "abstand_sma200_pct": -3.09,
    "sma50_ueber_sma200": false,
-   "rsi14": 51.3,
+   "rsi14": 51.4,
    "hoch_52w": 185.7,
    "tief_52w": 137.97,
-   "perf_1m_pct": 1.15,
-   "perf_3m_pct": -1.21,
-   "perf_6m_pct": -5.05,
-   "perf_12m_pct": 15.68,
+   "perf_1m_pct": 1.19,
+   "perf_3m_pct": -1.18,
+   "perf_6m_pct": -5.02,
+   "perf_12m_pct": 15.71,
    "signale": [],
    "name": "Tele2 B",
-   "momentum_rang_3m": 102
+   "momentum_rang_3m": 104
   },
   "VIE.PA": {
    "datum": "2026-12-03",
@@ -796,7 +794,7 @@
    "perf_12m_pct": 28.66,
    "signale": [],
    "name": "Veolia",
-   "momentum_rang_3m": 34
+   "momentum_rang_3m": 35
   },
   "EVD.DE": {
    "datum": "2026-12-03",
@@ -816,7 +814,7 @@
    "perf_12m_pct": -17.85,
    "signale": [],
    "name": "CTS Eventim",
-   "momentum_rang_3m": 41
+   "momentum_rang_3m": 42
   },
   "DTE.DE": {
    "datum": "2026-12-03",
@@ -836,27 +834,27 @@
    "perf_12m_pct": 3.28,
    "signale": [],
    "name": "Deutsche Telekom",
-   "momentum_rang_3m": 110
+   "momentum_rang_3m": 112
   },
   "ELISA.HE": {
    "datum": "2026-12-03",
-   "kurs": 33.38,
+   "kurs": 33.4,
    "kurs_vortag": 33.02,
    "sma50": 33.78,
    "sma200": 36.78,
-   "abstand_sma50_pct": -1.2,
-   "abstand_sma200_pct": -9.25,
+   "abstand_sma50_pct": -1.14,
+   "abstand_sma200_pct": -9.2,
    "sma50_ueber_sma200": false,
-   "rsi14": 52.4,
+   "rsi14": 52.6,
    "hoch_52w": 42.71,
    "tief_52w": 31.44,
-   "perf_1m_pct": -2.34,
-   "perf_3m_pct": -4.26,
-   "perf_6m_pct": -12.65,
-   "perf_12m_pct": -6.66,
+   "perf_1m_pct": -2.28,
+   "perf_3m_pct": -4.2,
+   "perf_6m_pct": -12.59,
+   "perf_12m_pct": -6.61,
    "signale": [],
    "name": "Elisa",
-   "momentum_rang_3m": 115
+   "momentum_rang_3m": 116
   },
   "INW.MI": {
    "datum": "2026-12-03",
@@ -880,23 +878,23 @@
   },
   "G24.DE": {
    "datum": "2026-12-03",
-   "kurs": 85.1,
+   "kurs": 85.05,
    "kurs_vortag": 84.1,
-   "sma50": 80.91,
+   "sma50": 80.9,
    "sma200": 74.03,
-   "abstand_sma50_pct": 5.19,
-   "abstand_sma200_pct": 14.95,
+   "abstand_sma50_pct": 5.12,
+   "abstand_sma200_pct": 14.88,
    "sma50_ueber_sma200": true,
-   "rsi14": 52.3,
+   "rsi14": 52.2,
    "hoch_52w": 91.25,
    "tief_52w": 62.03,
-   "perf_1m_pct": -6.74,
-   "perf_3m_pct": 12.86,
-   "perf_6m_pct": 16.56,
-   "perf_12m_pct": 0.49,
+   "perf_1m_pct": -6.79,
+   "perf_3m_pct": 12.8,
+   "perf_6m_pct": 16.49,
+   "perf_12m_pct": 0.44,
    "signale": [],
    "name": "Scout24",
-   "momentum_rang_3m": 36
+   "momentum_rang_3m": 38
   },
   "TMUS": {
    "datum": "2026-12-02",
@@ -916,7 +914,7 @@
    "perf_12m_pct": -14.02,
    "signale": [],
    "name": "T-Mobile US",
-   "momentum_rang_3m": 121
+   "momentum_rang_3m": 123
   },
   "ALV": {
    "datum": "2026-12-02",
@@ -936,7 +934,7 @@
    "perf_12m_pct": 2.32,
    "signale": [],
    "name": "Autoliv",
-   "momentum_rang_3m": 105
+   "momentum_rang_3m": 107
   },
   "LOW": {
    "datum": "2026-12-02",
@@ -958,25 +956,47 @@
    "name": "Lowe's",
    "momentum_rang_3m": 16
   },
+  "BC.MI": {
+   "datum": "2026-12-03",
+   "kurs": 85.26,
+   "kurs_vortag": 85.5,
+   "sma50": 85.31,
+   "sma200": 82.71,
+   "abstand_sma50_pct": -0.05,
+   "abstand_sma200_pct": 3.09,
+   "sma50_ueber_sma200": true,
+   "rsi14": 44.4,
+   "hoch_52w": 100.84,
+   "tief_52w": 69.44,
+   "perf_1m_pct": -2.67,
+   "perf_3m_pct": 5.86,
+   "perf_6m_pct": -2.16,
+   "perf_12m_pct": -7.07,
+   "signale": [
+    "KURS_UNTER_50T"
+   ],
+   "name": "Brunello Cucinelli",
+   "momentum_rang_3m": 73
+  },
   "COLO-B.CO": {
    "datum": "2026-12-03",
-   "kurs": 487.1,
+   "kurs": 487.5,
    "kurs_vortag": 490.4,
-   "sma50": 474.68,
+   "sma50": 474.69,
    "sma200": 434.78,
-   "abstand_sma50_pct": 2.62,
-   "abstand_sma200_pct": 12.03,
+   "abstand_sma50_pct": 2.7,
+   "abstand_sma200_pct": 12.12,
    "sma50_ueber_sma200": true,
-   "rsi14": 45.5,
+   "rsi14": 45.7,
    "hoch_52w": 573.92,
    "tief_52w": 372.3,
-   "perf_1m_pct": -6.83,
-   "perf_3m_pct": 7.58,
-   "perf_6m_pct": 27.15,
-   "perf_12m_pct": -12.88,
+   "perf_1m_pct": -6.75,
+   "perf_3m_pct": 7.66,
+   "perf_6m_pct": 27.25,
+   "perf_12m_pct": -12.81,
    "signale": [],
    "name": "Coloplast B",
-   "momentum_rang_3m": 63
+   "momentum_rang_3m": 64
   },
   "PIRC.MI": {
    "datum": "2026-12-03",
@@ -996,7 +1016,7 @@
    "perf_12m_pct": 8.58,
    "signale": [],
    "name": "Pirelli",
-   "momentum_rang_3m": 117
+   "momentum_rang_3m": 119
   },
   "DRI": {
    "datum": "2026-12-02",
@@ -1018,7 +1038,7 @@
     "NEUES_52W_HOCH"
    ],
    "name": "Darden Restaurants",
-   "momentum_rang_3m": 43
+   "momentum_rang_3m": 44
   },
   "DPZ": {
    "datum": "2026-12-02",
@@ -1038,7 +1058,7 @@
    "perf_12m_pct": -15.34,
    "signale": [],
    "name": "Domino's Pizza",
-   "momentum_rang_3m": 89
+   "momentum_rang_3m": 91
   },
   "DHI": {
    "datum": "2026-12-02",
@@ -1058,7 +1078,7 @@
    "perf_12m_pct": -4.97,
    "signale": [],
    "name": "D.R. Horton",
-   "momentum_rang_3m": 80
+   "momentum_rang_3m": 82
   },
   "RACE.MI": {
    "datum": "2026-12-03",
@@ -1078,27 +1098,27 @@
    "perf_12m_pct": 8.74,
    "signale": [],
    "name": "Ferrari",
-   "momentum_rang_3m": 87
+   "momentum_rang_3m": 89
   },
   "RMS.PA": {
    "datum": "2026-12-03",
-   "kurs": 1296.5,
+   "kurs": 1295.5,
    "kurs_vortag": 1295.5,
-   "sma50": 1305.14,
-   "sma200": 1555.23,
-   "abstand_sma50_pct": -0.66,
-   "abstand_sma200_pct": -16.64,
+   "sma50": 1305.12,
+   "sma200": 1555.22,
+   "abstand_sma50_pct": -0.74,
+   "abstand_sma200_pct": -16.7,
    "sma50_ueber_sma200": false,
-   "rsi14": 50.0,
+   "rsi14": 49.8,
    "hoch_52w": 2217.65,
    "tief_52w": 1225.5,
-   "perf_1m_pct": -5.54,
-   "perf_3m_pct": -12.1,
-   "perf_6m_pct": -20.73,
-   "perf_12m_pct": -38.58,
+   "perf_1m_pct": -5.61,
+   "perf_3m_pct": -12.17,
+   "perf_6m_pct": -20.79,
+   "perf_12m_pct": -38.62,
    "signale": [],
    "name": "Hermès",
-   "momentum_rang_3m": 130
+   "momentum_rang_3m": 132
   },
   "LEN": {
    "datum": "2026-12-02",
@@ -1118,27 +1138,27 @@
    "perf_12m_pct": -37.58,
    "signale": [],
    "name": "Lennar A",
-   "momentum_rang_3m": 114
+   "momentum_rang_3m": 117
   },
   "MC.PA": {
    "datum": "2026-12-03",
-   "kurs": 400.95,
+   "kurs": 400.8,
    "kurs_vortag": 395.45,
-   "sma50": 387.92,
+   "sma50": 387.91,
    "sma200": 444.13,
-   "abstand_sma50_pct": 3.36,
-   "abstand_sma200_pct": -9.72,
+   "abstand_sma50_pct": 3.32,
+   "abstand_sma200_pct": -9.76,
    "sma50_ueber_sma200": false,
-   "rsi14": 56.7,
+   "rsi14": 56.6,
    "hoch_52w": 632.72,
    "tief_52w": 373.29,
-   "perf_1m_pct": -2.32,
-   "perf_3m_pct": -5.7,
-   "perf_6m_pct": -16.62,
-   "perf_12m_pct": -33.9,
+   "perf_1m_pct": -2.35,
+   "perf_3m_pct": -5.74,
+   "perf_6m_pct": -16.65,
+   "perf_12m_pct": -33.93,
    "signale": [],
    "name": "LVMH",
-   "momentum_rang_3m": 119
+   "momentum_rang_3m": 121
   },
   "MCD": {
    "datum": "2026-12-02",
@@ -1160,69 +1180,69 @@
     "KURS_UEBER_200T"
    ],
    "name": "McDonald's",
-   "momentum_rang_3m": 64
+   "momentum_rang_3m": 65
   },
   "ML.PA": {
    "datum": "2026-12-03",
-   "kurs": 31.9,
+   "kurs": 31.91,
    "kurs_vortag": 31.52,
    "sma50": 32.66,
    "sma200": 32.25,
-   "abstand_sma50_pct": -2.32,
-   "abstand_sma200_pct": -1.1,
+   "abstand_sma50_pct": -2.29,
+   "abstand_sma200_pct": -1.07,
    "sma50_ueber_sma200": true,
-   "rsi14": 47.4,
+   "rsi14": 47.5,
    "hoch_52w": 35.17,
    "tief_52w": 26.34,
-   "perf_1m_pct": -4.03,
-   "perf_3m_pct": -7.46,
-   "perf_6m_pct": -1.69,
-   "perf_12m_pct": 19.11,
+   "perf_1m_pct": -4.0,
+   "perf_3m_pct": -7.43,
+   "perf_6m_pct": -1.66,
+   "perf_12m_pct": 19.15,
    "signale": [],
    "name": "Michelin",
-   "momentum_rang_3m": 124
+   "momentum_rang_3m": 126
   },
   "MONC.MI": {
    "datum": "2026-12-03",
-   "kurs": 39.47,
+   "kurs": 39.46,
    "kurs_vortag": 39.9,
    "sma50": 42.94,
    "sma200": 48.72,
-   "abstand_sma50_pct": -8.07,
-   "abstand_sma200_pct": -18.99,
+   "abstand_sma50_pct": -8.09,
+   "abstand_sma200_pct": -19.01,
    "sma50_ueber_sma200": false,
-   "rsi14": 34.5,
+   "rsi14": 34.4,
    "hoch_52w": 56.91,
    "tief_52w": 39.49,
-   "perf_1m_pct": -15.84,
-   "perf_3m_pct": -14.53,
-   "perf_6m_pct": -28.7,
-   "perf_12m_pct": -29.54,
+   "perf_1m_pct": -15.86,
+   "perf_3m_pct": -14.55,
+   "perf_6m_pct": -28.72,
+   "perf_12m_pct": -29.56,
    "signale": [
     "NEUES_52W_TIEF"
    ],
    "name": "Moncler",
-   "momentum_rang_3m": 136
+   "momentum_rang_3m": 138
   },
   "NXT.L": {
    "datum": "2026-12-03",
-   "kurs": 15810.0,
+   "kurs": 15800.0,
    "kurs_vortag": 15914.02,
-   "sma50": 15316.68,
-   "sma200": 14289.82,
-   "abstand_sma50_pct": 3.22,
-   "abstand_sma200_pct": 10.64,
+   "sma50": 15316.48,
+   "sma200": 14289.77,
+   "abstand_sma50_pct": 3.16,
+   "abstand_sma200_pct": 10.57,
    "sma50_ueber_sma200": true,
-   "rsi14": 52.8,
+   "rsi14": 52.5,
    "hoch_52w": 16079.01,
    "tief_52w": 12002.78,
-   "perf_1m_pct": 1.32,
-   "perf_3m_pct": 2.01,
-   "perf_6m_pct": 14.88,
-   "perf_12m_pct": 11.39,
+   "perf_1m_pct": 1.26,
+   "perf_3m_pct": 1.94,
+   "perf_6m_pct": 14.81,
+   "perf_12m_pct": 11.32,
    "signale": [],
    "name": "Next",
-   "momentum_rang_3m": 88
+   "momentum_rang_3m": 90
   },
   "NKE": {
    "datum": "2026-12-02",
@@ -1242,7 +1262,7 @@
    "perf_12m_pct": -43.7,
    "signale": [],
    "name": "Nike",
-   "momentum_rang_3m": 120
+   "momentum_rang_3m": 122
   },
   "CFR.SW": {
    "datum": "2026-12-03",
@@ -1262,7 +1282,7 @@
    "perf_12m_pct": 6.17,
    "signale": [],
    "name": "Richemont",
-   "momentum_rang_3m": 100
+   "momentum_rang_3m": 102
   },
   "TJX": {
    "datum": "2026-12-02",
@@ -1282,7 +1302,7 @@
    "perf_12m_pct": -8.44,
    "signale": [],
    "name": "TJX Companies",
-   "momentum_rang_3m": 79
+   "momentum_rang_3m": 81
   },
   "COST": {
    "datum": "2026-12-02",
@@ -1322,7 +1342,7 @@
    "perf_12m_pct": 26.28,
    "signale": [],
    "name": "Colgate-Palmolive",
-   "momentum_rang_3m": 55
+   "momentum_rang_3m": 56
   },
   "KO": {
    "datum": "2026-12-02",
@@ -1342,7 +1362,7 @@
    "perf_12m_pct": 34.75,
    "signale": [],
    "name": "Coca-Cola",
-   "momentum_rang_3m": 60
+   "momentum_rang_3m": 61
   },
   "DG": {
    "datum": "2026-12-02",
@@ -1362,27 +1382,27 @@
    "perf_12m_pct": 24.27,
    "signale": [],
    "name": "Dollar General",
-   "momentum_rang_3m": 86
+   "momentum_rang_3m": 88
   },
   "BN.PA": {
    "datum": "2026-12-03",
-   "kurs": 68.24,
+   "kurs": 68.22,
    "kurs_vortag": 68.78,
    "sma50": 64.23,
    "sma200": 65.85,
-   "abstand_sma50_pct": 6.24,
-   "abstand_sma200_pct": 3.64,
+   "abstand_sma50_pct": 6.21,
+   "abstand_sma200_pct": 3.61,
    "sma50_ueber_sma200": false,
-   "rsi14": 55.2,
+   "rsi14": 55.1,
    "hoch_52w": 75.62,
    "tief_52w": 57.58,
-   "perf_1m_pct": 0.89,
-   "perf_3m_pct": 7.33,
-   "perf_6m_pct": 2.86,
-   "perf_12m_pct": -7.18,
+   "perf_1m_pct": 0.86,
+   "perf_3m_pct": 7.3,
+   "perf_6m_pct": 2.83,
+   "perf_12m_pct": -7.2,
    "signale": [],
    "name": "Danone",
-   "momentum_rang_3m": 65
+   "momentum_rang_3m": 66
   },
   "HSY": {
    "datum": "2026-12-02",
@@ -1402,7 +1422,7 @@
    "perf_12m_pct": -0.88,
    "signale": [],
    "name": "Hershey",
-   "momentum_rang_3m": 93
+   "momentum_rang_3m": 95
   },
   "ORK.OL": {
    "datum": "2026-12-03",
@@ -1442,7 +1462,7 @@
    "perf_12m_pct": -1.61,
    "signale": [],
    "name": "PepsiCo",
-   "momentum_rang_3m": 90
+   "momentum_rang_3m": 92
   },
   "PG": {
    "datum": "2026-12-02",
@@ -1504,27 +1524,27 @@
    "perf_12m_pct": 14.68,
    "signale": [],
    "name": "BlackRock",
-   "momentum_rang_3m": 71
+   "momentum_rang_3m": 72
   },
   "EQT.ST": {
    "datum": "2026-12-03",
-   "kurs": 308.8,
+   "kurs": 308.7,
    "kurs_vortag": 308.3,
    "sma50": 297.01,
    "sma200": 298.77,
-   "abstand_sma50_pct": 3.97,
-   "abstand_sma200_pct": 3.36,
+   "abstand_sma50_pct": 3.94,
+   "abstand_sma200_pct": 3.32,
    "sma50_ueber_sma200": false,
    "rsi14": 55.1,
    "hoch_52w": 368.61,
    "tief_52w": 259.78,
-   "perf_1m_pct": -2.68,
-   "perf_3m_pct": -0.25,
-   "perf_6m_pct": 7.17,
-   "perf_12m_pct": -1.94,
+   "perf_1m_pct": -2.71,
+   "perf_3m_pct": -0.28,
+   "perf_6m_pct": 7.13,
+   "perf_12m_pct": -1.97,
    "signale": [],
    "name": "EQT AB",
-   "momentum_rang_3m": 99
+   "momentum_rang_3m": 101
   },
   "MA": {
    "datum": "2026-12-02",
@@ -1544,7 +1564,7 @@
    "perf_12m_pct": 24.37,
    "signale": [],
    "name": "Mastercard",
-   "momentum_rang_3m": 27
+   "momentum_rang_3m": 28
   },
   "LSEG.L": {
    "datum": "2026-12-03",
@@ -1604,7 +1624,7 @@
    "perf_12m_pct": 32.12,
    "signale": [],
    "name": "Visa",
-   "momentum_rang_3m": 26
+   "momentum_rang_3m": 27
   },
   "SAN.MC": {
    "datum": "2026-12-03",
@@ -1612,19 +1632,19 @@
    "kurs_vortag": 11.01,
    "sma50": 11.24,
    "sma200": 11.15,
-   "abstand_sma50_pct": -4.14,
-   "abstand_sma200_pct": -3.42,
+   "abstand_sma50_pct": -4.16,
+   "abstand_sma200_pct": -3.43,
    "sma50_ueber_sma200": true,
    "rsi14": 48.0,
    "hoch_52w": 12.8,
    "tief_52w": 9.03,
-   "perf_1m_pct": 0.39,
-   "perf_3m_pct": -15.4,
-   "perf_6m_pct": 4.39,
-   "perf_12m_pct": 16.27,
+   "perf_1m_pct": 0.37,
+   "perf_3m_pct": -15.41,
+   "perf_6m_pct": 4.37,
+   "perf_12m_pct": 16.25,
    "signale": [],
    "name": "Banco Santander",
-   "momentum_rang_3m": 138
+   "momentum_rang_3m": 140
   },
   "JPM": {
    "datum": "2026-12-02",
@@ -1644,69 +1664,89 @@
    "perf_12m_pct": 7.26,
    "signale": [],
    "name": "JPMorgan Chase",
-   "momentum_rang_3m": 126
+   "momentum_rang_3m": 128
   },
   "STAN.L": {
    "datum": "2026-12-03",
-   "kurs": 1972.0,
+   "kurs": 1973.0,
    "kurs_vortag": 2027.0,
-   "sma50": 2098.68,
+   "sma50": 2098.7,
    "sma200": 1999.01,
-   "abstand_sma50_pct": -6.04,
-   "abstand_sma200_pct": -1.35,
+   "abstand_sma50_pct": -5.99,
+   "abstand_sma200_pct": -1.3,
    "sma50_ueber_sma200": true,
-   "rsi14": 44.7,
+   "rsi14": 44.8,
    "hoch_52w": 2338.0,
    "tief_52w": 1517.36,
-   "perf_1m_pct": -7.59,
-   "perf_3m_pct": -13.09,
-   "perf_6m_pct": 8.9,
-   "perf_12m_pct": 18.7,
+   "perf_1m_pct": -7.54,
+   "perf_3m_pct": -13.05,
+   "perf_6m_pct": 8.96,
+   "perf_12m_pct": 18.76,
    "signale": [
     "KURS_UNTER_200T"
    ],
    "name": "Standard Chartered",
-   "momentum_rang_3m": 132
+   "momentum_rang_3m": 134
   },
   "G.MI": {
    "datum": "2026-12-03",
-   "kurs": 44.44,
+   "kurs": 44.42,
    "kurs_vortag": 44.91,
    "sma50": 43.15,
    "sma200": 40.44,
-   "abstand_sma50_pct": 2.99,
-   "abstand_sma200_pct": 9.88,
+   "abstand_sma50_pct": 2.94,
+   "abstand_sma200_pct": 9.83,
    "sma50_ueber_sma200": true,
-   "rsi14": 56.4,
+   "rsi14": 56.1,
    "hoch_52w": 46.19,
    "tief_52w": 31.5,
-   "perf_1m_pct": 0.95,
-   "perf_3m_pct": -0.76,
-   "perf_6m_pct": 8.26,
-   "perf_12m_pct": 37.47,
+   "perf_1m_pct": 0.91,
+   "perf_3m_pct": -0.8,
+   "perf_6m_pct": 8.21,
+   "perf_12m_pct": 37.41,
    "signale": [],
    "name": "Generali",
-   "momentum_rang_3m": 101
+   "momentum_rang_3m": 103
+  },
+  "MRSH": {
+   "datum": "2026-12-02",
+   "kurs": 214.41,
+   "kurs_vortag": 211.06,
+   "sma50": 193.37,
+   "sma200": 178.74,
+   "abstand_sma50_pct": 10.88,
+   "abstand_sma200_pct": 19.96,
+   "sma50_ueber_sma200": true,
+   "rsi14": 63.0,
+   "hoch_52w": 218.04,
+   "tief_52w": 155.53,
+   "perf_1m_pct": 4.4,
+   "perf_3m_pct": 14.81,
+   "perf_6m_pct": 37.86,
+   "perf_12m_pct": 19.08,
+   "signale": [],
+   "name": "Marsh McLennan",
+   "momentum_rang_3m": 26
   },
   "ASRNL.AS": {
    "datum": "2026-12-03",
-   "kurs": 81.44,
+   "kurs": 81.42,
    "kurs_vortag": 83.3,
    "sma50": 75.91,
    "sma200": 67.24,
-   "abstand_sma50_pct": 7.29,
-   "abstand_sma200_pct": 21.12,
+   "abstand_sma50_pct": 7.26,
+   "abstand_sma200_pct": 21.09,
    "sma50_ueber_sma200": true,
-   "rsi14": 63.1,
+   "rsi14": 63.0,
    "hoch_52w": 83.3,
    "tief_52w": 54.46,
-   "perf_1m_pct": 4.17,
-   "perf_3m_pct": 10.11,
-   "perf_6m_pct": 29.88,
-   "perf_12m_pct": 47.54,
+   "perf_1m_pct": 4.14,
+   "perf_3m_pct": 10.09,
+   "perf_6m_pct": 29.85,
+   "perf_12m_pct": 47.5,
    "signale": [],
    "name": "ASR Nederland",
-   "momentum_rang_3m": 54
+   "momentum_rang_3m": 55
   },
   "SREN.SW": {
    "datum": "2026-12-03",
@@ -1726,7 +1766,7 @@
    "perf_12m_pct": 17.04,
    "signale": [],
    "name": "Swiss Re",
-   "momentum_rang_3m": 35
+   "momentum_rang_3m": 36
   },
   "ZURN.SW": {
    "datum": "2026-12-03",
@@ -1746,7 +1786,7 @@
    "perf_12m_pct": 20.71,
    "signale": [],
    "name": "Zurich Insurance",
-   "momentum_rang_3m": 52
+   "momentum_rang_3m": 53
   },
   "ABT": {
    "datum": "2026-12-02",
@@ -1766,7 +1806,7 @@
    "perf_12m_pct": -15.07,
    "signale": [],
    "name": "Abbott",
-   "momentum_rang_3m": 111
+   "momentum_rang_3m": 113
   },
   "AMGN": {
    "datum": "2026-12-02",
@@ -1788,7 +1828,7 @@
     "NEUES_52W_HOCH"
    ],
    "name": "Amgen",
-   "momentum_rang_3m": 56
+   "momentum_rang_3m": 57
   },
   "DHR": {
    "datum": "2026-12-02",
@@ -1810,7 +1850,7 @@
     "KURS_UEBER_50T"
    ],
    "name": "Danaher",
-   "momentum_rang_3m": 58
+   "momentum_rang_3m": 59
   },
   "EL.PA": {
    "datum": "2026-12-03",
@@ -1830,7 +1870,7 @@
    "perf_12m_pct": -43.11,
    "signale": [],
    "name": "EssilorLuxottica",
-   "momentum_rang_3m": 31
+   "momentum_rang_3m": 32
   },
   "GILD": {
    "datum": "2026-12-02",
@@ -1850,7 +1890,7 @@
    "perf_12m_pct": 43.58,
    "signale": [],
    "name": "Gilead",
-   "momentum_rang_3m": 20
+   "momentum_rang_3m": 19
   },
   "JNJ": {
    "datum": "2026-12-02",
@@ -1872,7 +1912,7 @@
     "KURS_UEBER_50T"
    ],
    "name": "Johnson & Johnson",
-   "momentum_rang_3m": 108
+   "momentum_rang_3m": 110
   },
   "MDT": {
    "datum": "2026-12-02",
@@ -1892,7 +1932,7 @@
    "perf_12m_pct": -5.46,
    "signale": [],
    "name": "Medtronic",
-   "momentum_rang_3m": 82
+   "momentum_rang_3m": 84
   },
   "MRK": {
    "datum": "2026-12-02",
@@ -1912,24 +1952,24 @@
    "perf_12m_pct": 44.27,
    "signale": [],
    "name": "Merck & Co",
-   "momentum_rang_3m": 118
+   "momentum_rang_3m": 120
   },
   "MRK.DE": {
    "datum": "2026-12-03",
-   "kurs": 157.3,
+   "kurs": 157.2,
    "kurs_vortag": 155.9,
    "sma50": 145.55,
    "sma200": 131.87,
-   "abstand_sma50_pct": 8.07,
-   "abstand_sma200_pct": 19.28,
+   "abstand_sma50_pct": 8.0,
+   "abstand_sma200_pct": 19.2,
    "sma50_ueber_sma200": true,
-   "rsi14": 68.2,
+   "rsi14": 68.0,
    "hoch_52w": 155.9,
    "tief_52w": 100.78,
-   "perf_1m_pct": 4.55,
-   "perf_3m_pct": 16.43,
-   "perf_6m_pct": 15.28,
-   "perf_12m_pct": 34.38,
+   "perf_1m_pct": 4.49,
+   "perf_3m_pct": 16.36,
+   "perf_6m_pct": 15.21,
+   "perf_12m_pct": 34.3,
    "signale": [
     "NEUES_52W_HOCH"
    ],
@@ -1954,27 +1994,27 @@
    "perf_12m_pct": 29.08,
    "signale": [],
    "name": "Novartis",
-   "momentum_rang_3m": 81
+   "momentum_rang_3m": 83
   },
   "NOVO-B.CO": {
    "datum": "2026-12-03",
-   "kurs": 294.1,
+   "kurs": 293.85,
    "kurs_vortag": 283.45,
    "sma50": 265.45,
    "sma200": 275.33,
-   "abstand_sma50_pct": 10.79,
-   "abstand_sma200_pct": 6.82,
+   "abstand_sma50_pct": 10.7,
+   "abstand_sma200_pct": 6.73,
    "sma50_ueber_sma200": false,
-   "rsi14": 68.1,
+   "rsi14": 68.0,
    "hoch_52w": 383.09,
    "tief_52w": 220.97,
-   "perf_1m_pct": 3.12,
-   "perf_3m_pct": -1.62,
-   "perf_6m_pct": 5.21,
-   "perf_12m_pct": -0.89,
+   "perf_1m_pct": 3.03,
+   "perf_3m_pct": -1.71,
+   "perf_6m_pct": 5.12,
+   "perf_12m_pct": -0.98,
    "signale": [],
    "name": "Novo Nordisk B",
-   "momentum_rang_3m": 104
+   "momentum_rang_3m": 106
   },
   "REC.MI": {
    "datum": "2026-11-24",
@@ -1994,24 +2034,24 @@
    "perf_12m_pct": null,
    "signale": [],
    "name": "Recordati",
-   "momentum_rang_3m": 95
+   "momentum_rang_3m": 97
   },
   "SDZ.SW": {
    "datum": "2026-12-03",
-   "kurs": 83.68,
+   "kurs": 83.64,
    "kurs_vortag": 83.32,
    "sma50": 78.54,
    "sma200": 69.59,
-   "abstand_sma50_pct": 6.54,
-   "abstand_sma200_pct": 20.24,
+   "abstand_sma50_pct": 6.49,
+   "abstand_sma200_pct": 20.18,
    "sma50_ueber_sma200": true,
-   "rsi14": 58.6,
+   "rsi14": 58.5,
    "hoch_52w": 86.9,
    "tief_52w": 55.82,
-   "perf_1m_pct": 1.87,
-   "perf_3m_pct": 22.63,
-   "perf_6m_pct": 26.75,
-   "perf_12m_pct": 49.27,
+   "perf_1m_pct": 1.83,
+   "perf_3m_pct": 22.57,
+   "perf_6m_pct": 26.69,
+   "perf_12m_pct": 49.2,
    "signale": [],
    "name": "Sandoz",
    "momentum_rang_3m": 5
@@ -2034,7 +2074,7 @@
    "perf_12m_pct": -14.19,
    "signale": [],
    "name": "Stryker",
-   "momentum_rang_3m": 92
+   "momentum_rang_3m": 94
   },
   "TMO": {
    "datum": "2026-12-02",
@@ -2076,47 +2116,47 @@
    "perf_12m_pct": 27.57,
    "signale": [],
    "name": "ADP",
-   "momentum_rang_3m": 30
+   "momentum_rang_3m": 31
   },
   "ALFA.ST": {
    "datum": "2026-12-03",
-   "kurs": 559.2,
+   "kurs": 559.0,
    "kurs_vortag": 556.2,
    "sma50": 551.24,
    "sma200": 546.23,
-   "abstand_sma50_pct": 1.44,
-   "abstand_sma200_pct": 2.37,
+   "abstand_sma50_pct": 1.41,
+   "abstand_sma200_pct": 2.34,
    "sma50_ueber_sma200": true,
-   "rsi14": 59.9,
+   "rsi14": 59.8,
    "hoch_52w": 590.0,
    "tief_52w": 437.49,
-   "perf_1m_pct": 2.98,
-   "perf_3m_pct": 0.04,
-   "perf_6m_pct": 5.47,
-   "perf_12m_pct": 27.53,
+   "perf_1m_pct": 2.95,
+   "perf_3m_pct": 0.0,
+   "perf_6m_pct": 5.43,
+   "perf_12m_pct": 27.49,
    "signale": [],
    "name": "Alfa Laval",
-   "momentum_rang_3m": 96
+   "momentum_rang_3m": 98
   },
   "ATCO-A.ST": {
    "datum": "2026-12-03",
-   "kurs": 196.35,
+   "kurs": 196.3,
    "kurs_vortag": 194.1,
    "sma50": 193.66,
    "sma200": 188.08,
-   "abstand_sma50_pct": 1.39,
-   "abstand_sma200_pct": 4.4,
+   "abstand_sma50_pct": 1.36,
+   "abstand_sma200_pct": 4.37,
    "sma50_ueber_sma200": true,
    "rsi14": 57.3,
    "hoch_52w": 211.82,
    "tief_52w": 154.64,
-   "perf_1m_pct": 5.62,
-   "perf_3m_pct": -3.83,
-   "perf_6m_pct": 10.36,
-   "perf_12m_pct": 24.3,
+   "perf_1m_pct": 5.59,
+   "perf_3m_pct": -3.86,
+   "perf_6m_pct": 10.33,
+   "perf_12m_pct": 24.27,
    "signale": [],
    "name": "Atlas Copco A",
-   "momentum_rang_3m": 112
+   "momentum_rang_3m": 114
   },
   "CAT": {
    "datum": "2026-12-02",
@@ -2136,7 +2176,7 @@
    "perf_12m_pct": 4.06,
    "signale": [],
    "name": "Caterpillar",
-   "momentum_rang_3m": 146
+   "momentum_rang_3m": 148
   },
   "CTAS": {
    "datum": "2026-12-02",
@@ -2160,43 +2200,43 @@
   },
   "DHL.DE": {
    "datum": "2026-12-03",
-   "kurs": 59.22,
+   "kurs": 59.24,
    "kurs_vortag": 59.62,
-   "sma50": 57.99,
+   "sma50": 58.0,
    "sma200": 52.81,
-   "abstand_sma50_pct": 2.11,
-   "abstand_sma200_pct": 12.14,
+   "abstand_sma50_pct": 2.15,
+   "abstand_sma200_pct": 12.18,
    "sma50_ueber_sma200": true,
-   "rsi14": 54.0,
+   "rsi14": 54.1,
    "hoch_52w": 61.0,
    "tief_52w": 42.13,
-   "perf_1m_pct": -1.73,
-   "perf_3m_pct": 6.7,
-   "perf_6m_pct": 16.53,
-   "perf_12m_pct": 35.7,
+   "perf_1m_pct": -1.69,
+   "perf_3m_pct": 6.74,
+   "perf_6m_pct": 16.57,
+   "perf_12m_pct": 35.74,
    "signale": [],
    "name": "DHL Group",
-   "momentum_rang_3m": 68
+   "momentum_rang_3m": 67
   },
   "DPLM.L": {
    "datum": "2026-12-03",
-   "kurs": 7180.0,
+   "kurs": 7185.0,
    "kurs_vortag": 7010.0,
-   "sma50": 7303.2,
-   "sma200": 6921.07,
-   "abstand_sma50_pct": -1.69,
-   "abstand_sma200_pct": 3.74,
+   "sma50": 7303.3,
+   "sma200": 6921.09,
+   "abstand_sma50_pct": -1.62,
+   "abstand_sma200_pct": 3.81,
    "sma50_ueber_sma200": true,
-   "rsi14": 55.7,
+   "rsi14": 55.8,
    "hoch_52w": 7930.0,
    "tief_52w": 5014.86,
-   "perf_1m_pct": 1.92,
-   "perf_3m_pct": -0.21,
-   "perf_6m_pct": 2.57,
-   "perf_12m_pct": 30.56,
+   "perf_1m_pct": 1.99,
+   "perf_3m_pct": -0.14,
+   "perf_6m_pct": 2.64,
+   "perf_12m_pct": 30.65,
    "signale": [],
    "name": "Diploma",
-   "momentum_rang_3m": 97
+   "momentum_rang_3m": 99
   },
   "ETN": {
    "datum": "2026-12-02",
@@ -2216,7 +2256,7 @@
    "perf_12m_pct": 4.84,
    "signale": [],
    "name": "Eaton",
-   "momentum_rang_3m": 128
+   "momentum_rang_3m": 130
   },
   "EXPN.L": {
    "datum": "2026-12-03",
@@ -2256,7 +2296,7 @@
    "perf_12m_pct": 35.52,
    "signale": [],
    "name": "Fastenal",
-   "momentum_rang_3m": 49
+   "momentum_rang_3m": 50
   },
   "GET.PA": {
    "datum": "2026-12-03",
@@ -2276,7 +2316,7 @@
    "perf_12m_pct": 41.75,
    "signale": [],
    "name": "Getlink",
-   "momentum_rang_3m": 39
+   "momentum_rang_3m": 40
   },
   "ITW": {
    "datum": "2026-12-02",
@@ -2296,7 +2336,7 @@
    "perf_12m_pct": 17.9,
    "signale": [],
    "name": "Illinois Tool Works",
-   "momentum_rang_3m": 70
+   "momentum_rang_3m": 71
   },
   "OTIS": {
    "datum": "2026-12-02",
@@ -2320,45 +2360,45 @@
   },
   "REL.L": {
    "datum": "2026-12-03",
-   "kurs": 3126.0,
+   "kurs": 3124.0,
    "kurs_vortag": 3137.0,
-   "sma50": 2889.96,
-   "sma200": 2618.54,
-   "abstand_sma50_pct": 8.17,
-   "abstand_sma200_pct": 19.38,
+   "sma50": 2889.92,
+   "sma200": 2618.53,
+   "abstand_sma50_pct": 8.1,
+   "abstand_sma200_pct": 19.3,
    "sma50_ueber_sma200": true,
-   "rsi14": 63.6,
+   "rsi14": 63.3,
    "hoch_52w": 3177.17,
    "tief_52w": 2012.48,
-   "perf_1m_pct": 2.22,
-   "perf_3m_pct": 21.54,
-   "perf_6m_pct": 20.15,
-   "perf_12m_pct": 3.03,
+   "perf_1m_pct": 2.16,
+   "perf_3m_pct": 21.46,
+   "perf_6m_pct": 20.07,
+   "perf_12m_pct": 2.96,
    "signale": [],
    "name": "RELX",
    "momentum_rang_3m": 7
   },
   "SIE.DE": {
    "datum": "2026-12-03",
-   "kurs": 264.35,
+   "kurs": 264.75,
    "kurs_vortag": 260.95,
    "sma50": 268.03,
    "sma200": 261.17,
-   "abstand_sma50_pct": -1.37,
-   "abstand_sma200_pct": 1.22,
+   "abstand_sma50_pct": -1.23,
+   "abstand_sma200_pct": 1.37,
    "sma50_ueber_sma200": true,
-   "rsi14": 50.9,
+   "rsi14": 51.2,
    "hoch_52w": 289.85,
    "tief_52w": 203.75,
-   "perf_1m_pct": -4.1,
-   "perf_3m_pct": -2.24,
-   "perf_6m_pct": 2.3,
-   "perf_12m_pct": 17.28,
+   "perf_1m_pct": -3.95,
+   "perf_3m_pct": -2.09,
+   "perf_6m_pct": 2.46,
+   "perf_12m_pct": 17.45,
    "signale": [
     "KURS_UEBER_200T"
    ],
    "name": "Siemens",
-   "momentum_rang_3m": 107
+   "momentum_rang_3m": 108
   },
   "TT": {
    "datum": "2026-12-02",
@@ -2378,29 +2418,29 @@
    "perf_12m_pct": 5.16,
    "signale": [],
    "name": "Trane Technologies",
-   "momentum_rang_3m": 106
+   "momentum_rang_3m": 109
   },
   "DG.PA": {
    "datum": "2026-12-03",
-   "kurs": 118.25,
+   "kurs": 118.3,
    "kurs_vortag": 120.7,
    "sma50": 110.36,
    "sma200": 119.46,
-   "abstand_sma50_pct": 7.15,
-   "abstand_sma200_pct": -1.01,
+   "abstand_sma50_pct": 7.19,
+   "abstand_sma200_pct": -0.97,
    "sma50_ueber_sma200": false,
-   "rsi14": 63.5,
+   "rsi14": 63.7,
    "hoch_52w": 136.83,
    "tief_52w": 104.52,
-   "perf_1m_pct": 6.1,
-   "perf_3m_pct": 5.17,
-   "perf_6m_pct": -2.75,
-   "perf_12m_pct": 1.71,
+   "perf_1m_pct": 6.15,
+   "perf_3m_pct": 5.21,
+   "perf_6m_pct": -2.71,
+   "perf_12m_pct": 1.76,
    "signale": [
     "KURS_UNTER_200T"
    ],
    "name": "Vinci",
-   "momentum_rang_3m": 75
+   "momentum_rang_3m": 77
   },
   "WM": {
    "datum": "2026-12-02",
@@ -2420,24 +2460,24 @@
    "perf_12m_pct": 15.1,
    "signale": [],
    "name": "Waste Management",
-   "momentum_rang_3m": 44
+   "momentum_rang_3m": 45
   },
   "WKL.AS": {
    "datum": "2026-12-03",
-   "kurs": 89.14,
+   "kurs": 89.1,
    "kurs_vortag": 89.56,
    "sma50": 82.67,
    "sma200": 68.26,
-   "abstand_sma50_pct": 7.83,
-   "abstand_sma200_pct": 30.58,
+   "abstand_sma50_pct": 7.78,
+   "abstand_sma200_pct": 30.52,
    "sma50_ueber_sma200": true,
-   "rsi14": 58.0,
+   "rsi14": 57.9,
    "hoch_52w": 92.42,
    "tief_52w": 54.85,
-   "perf_1m_pct": -2.22,
-   "perf_3m_pct": 31.28,
-   "perf_6m_pct": 43.36,
-   "perf_12m_pct": 6.26,
+   "perf_1m_pct": -2.26,
+   "perf_3m_pct": 31.22,
+   "perf_6m_pct": 43.29,
+   "perf_12m_pct": 6.22,
    "signale": [],
    "name": "Wolters Kluwer",
    "momentum_rang_3m": 1
@@ -2460,27 +2500,27 @@
    "perf_12m_pct": -28.5,
    "signale": [],
    "name": "Xylem",
-   "momentum_rang_3m": 125
+   "momentum_rang_3m": 127
   },
   "VNA.DE": {
    "datum": "2026-12-03",
-   "kurs": 18.19,
+   "kurs": 18.18,
    "kurs_vortag": 17.74,
    "sma50": 16.88,
    "sma200": 20.0,
-   "abstand_sma50_pct": 7.81,
-   "abstand_sma200_pct": -9.04,
+   "abstand_sma50_pct": 7.73,
+   "abstand_sma200_pct": -9.12,
    "sma50_ueber_sma200": false,
-   "rsi14": 68.7,
+   "rsi14": 68.6,
    "hoch_52w": 27.08,
    "tief_52w": 15.98,
-   "perf_1m_pct": 7.73,
-   "perf_3m_pct": -2.86,
-   "perf_6m_pct": -8.89,
-   "perf_12m_pct": -24.38,
+   "perf_1m_pct": 7.64,
+   "perf_3m_pct": -2.94,
+   "perf_6m_pct": -8.96,
+   "perf_12m_pct": -24.44,
    "signale": [],
    "name": "Vonovia",
-   "momentum_rang_3m": 109
+   "momentum_rang_3m": 111
   },
   "ACN": {
    "datum": "2026-12-02",
@@ -2520,7 +2560,7 @@
    "perf_12m_pct": 18.42,
    "signale": [],
    "name": "Amphenol",
-   "momentum_rang_3m": 85
+   "momentum_rang_3m": 87
   },
   "AMAT": {
    "datum": "2026-12-02",
@@ -2540,7 +2580,7 @@
    "perf_12m_pct": 30.68,
    "signale": [],
    "name": "Applied Materials",
-   "momentum_rang_3m": 145
+   "momentum_rang_3m": 147
   },
   "AVGO": {
    "datum": "2026-12-02",
@@ -2560,7 +2600,7 @@
    "perf_12m_pct": -11.19,
    "signale": [],
    "name": "Broadcom",
-   "momentum_rang_3m": 123
+   "momentum_rang_3m": 125
   },
   "INTU": {
    "datum": "2026-12-02",
@@ -2580,7 +2620,7 @@
    "perf_12m_pct": -55.6,
    "signale": [],
    "name": "Intuit",
-   "momentum_rang_3m": 142
+   "momentum_rang_3m": 144
   },
   "LOGN.SW": {
    "datum": "2026-12-03",
@@ -2600,7 +2640,7 @@
    "perf_12m_pct": -5.27,
    "signale": [],
    "name": "Logitech",
-   "momentum_rang_3m": 69
+   "momentum_rang_3m": 70
   },
   "MCHP": {
    "datum": "2026-12-02",
@@ -2620,7 +2660,7 @@
    "perf_12m_pct": 18.66,
    "signale": [],
    "name": "Microchip Technology",
-   "momentum_rang_3m": 135
+   "momentum_rang_3m": 137
   },
   "QCOM": {
    "datum": "2026-12-02",
@@ -2642,27 +2682,27 @@
     "KURS_UNTER_200T"
    ],
    "name": "Qualcomm",
-   "momentum_rang_3m": 103
+   "momentum_rang_3m": 105
   },
   "SAP.DE": {
    "datum": "2026-12-03",
-   "kurs": 188.58,
+   "kurs": 188.34,
    "kurs_vortag": 189.08,
-   "sma50": 198.93,
+   "sma50": 198.92,
    "sma200": 167.46,
-   "abstand_sma50_pct": -5.2,
-   "abstand_sma200_pct": 12.61,
+   "abstand_sma50_pct": -5.32,
+   "abstand_sma200_pct": 12.47,
    "sma50_ueber_sma200": true,
-   "rsi14": 38.7,
+   "rsi14": 38.5,
    "hoch_52w": 215.75,
    "tief_52w": 128.32,
-   "perf_1m_pct": -12.0,
-   "perf_3m_pct": 3.16,
-   "perf_6m_pct": 25.97,
-   "perf_12m_pct": -8.74,
+   "perf_1m_pct": -12.11,
+   "perf_3m_pct": 3.03,
+   "perf_6m_pct": 25.81,
+   "perf_12m_pct": -8.86,
    "signale": [],
    "name": "SAP",
-   "momentum_rang_3m": 84
+   "momentum_rang_3m": 86
   },
   "TXN": {
    "datum": "2026-12-02",
@@ -2684,7 +2724,7 @@
     "KURS_UNTER_50T"
    ],
    "name": "Texas Instruments",
-   "momentum_rang_3m": 42
+   "momentum_rang_3m": 43
   },
   "TEL": {
    "datum": "2026-12-02",
@@ -2706,7 +2746,7 @@
     "KURS_UNTER_50T"
    ],
    "name": "TE Connectivity",
-   "momentum_rang_3m": 72
+   "momentum_rang_3m": 74
   },
   "AVY": {
    "datum": "2026-12-02",
@@ -2726,7 +2766,7 @@
    "perf_12m_pct": 10.36,
    "signale": [],
    "name": "Avery Dennison",
-   "momentum_rang_3m": 66
+   "momentum_rang_3m": 68
   },
   "ECL": {
    "datum": "2026-12-02",
@@ -2746,24 +2786,24 @@
    "perf_12m_pct": 15.01,
    "signale": [],
    "name": "Ecolab",
-   "momentum_rang_3m": 51
+   "momentum_rang_3m": 52
   },
   "GIVN.SW": {
    "datum": "2026-12-03",
-   "kurs": 4166.0,
+   "kurs": 4162.0,
    "kurs_vortag": 4150.0,
-   "sma50": 3874.02,
-   "sma200": 3266.16,
-   "abstand_sma50_pct": 7.54,
-   "abstand_sma200_pct": 27.55,
+   "sma50": 3873.94,
+   "sma200": 3266.14,
+   "abstand_sma50_pct": 7.44,
+   "abstand_sma200_pct": 27.43,
    "sma50_ueber_sma200": true,
-   "rsi14": 68.0,
+   "rsi14": 67.7,
    "hoch_52w": 4150.0,
    "tief_52w": 2606.0,
-   "perf_1m_pct": 2.28,
-   "perf_3m_pct": 28.94,
-   "perf_6m_pct": 32.0,
-   "perf_12m_pct": 26.47,
+   "perf_1m_pct": 2.19,
+   "perf_3m_pct": 28.81,
+   "perf_6m_pct": 31.88,
+   "perf_12m_pct": 26.35,
    "signale": [
     "NEUES_52W_HOCH"
    ],
@@ -2788,7 +2828,7 @@
    "perf_12m_pct": -13.94,
    "signale": [],
    "name": "Heidelberg Materials",
-   "momentum_rang_3m": 50
+   "momentum_rang_3m": 51
   },
   "HOLN.SW": {
    "datum": "2026-12-03",
@@ -2808,7 +2848,7 @@
    "perf_12m_pct": 3.88,
    "signale": [],
    "name": "Holcim",
-   "momentum_rang_3m": 83
+   "momentum_rang_3m": 85
   },
   "LIN": {
    "datum": "2026-12-02",
@@ -2828,27 +2868,27 @@
    "perf_12m_pct": 30.24,
    "signale": [],
    "name": "Linde",
-   "momentum_rang_3m": 62
+   "momentum_rang_3m": 63
   },
   "NSIS-B.CO": {
    "datum": "2026-12-03",
-   "kurs": 456.8,
+   "kurs": 457.6,
    "kurs_vortag": 460.0,
-   "sma50": 448.5,
+   "sma50": 448.51,
    "sma200": 410.81,
-   "abstand_sma50_pct": 1.85,
-   "abstand_sma200_pct": 11.2,
+   "abstand_sma50_pct": 2.03,
+   "abstand_sma200_pct": 11.39,
    "sma50_ueber_sma200": true,
-   "rsi14": 54.7,
+   "rsi14": 55.3,
    "hoch_52w": 481.5,
    "tief_52w": 340.24,
-   "perf_1m_pct": -0.52,
-   "perf_3m_pct": 4.79,
-   "perf_6m_pct": 17.04,
-   "perf_12m_pct": 15.45,
+   "perf_1m_pct": -0.35,
+   "perf_3m_pct": 4.98,
+   "perf_6m_pct": 17.25,
+   "perf_12m_pct": 15.66,
    "signale": [],
    "name": "Novonesis",
-   "momentum_rang_3m": 76
+   "momentum_rang_3m": 78
   },
   "PKG": {
    "datum": "2026-12-02",
@@ -2868,27 +2908,27 @@
    "perf_12m_pct": 22.64,
    "signale": [],
    "name": "Packaging Corp of America",
-   "momentum_rang_3m": 77
+   "momentum_rang_3m": 79
   },
   "RIO.L": {
    "datum": "2026-12-03",
-   "kurs": 6150.0,
+   "kurs": 6155.12,
    "kurs_vortag": 6034.0,
-   "sma50": 6410.76,
-   "sma200": 7064.18,
-   "abstand_sma50_pct": -4.07,
-   "abstand_sma200_pct": -12.94,
+   "sma50": 6410.86,
+   "sma200": 7064.21,
+   "abstand_sma50_pct": -3.99,
+   "abstand_sma200_pct": -12.87,
    "sma50_ueber_sma200": false,
-   "rsi14": 52.8,
+   "rsi14": 53.0,
    "hoch_52w": 8306.27,
    "tief_52w": 5473.4,
-   "perf_1m_pct": -0.82,
-   "perf_3m_pct": -19.52,
-   "perf_6m_pct": -17.64,
-   "perf_12m_pct": 11.99,
+   "perf_1m_pct": -0.74,
+   "perf_3m_pct": -19.46,
+   "perf_6m_pct": -17.57,
+   "perf_12m_pct": 12.09,
    "signale": [],
    "name": "Rio Tinto",
-   "momentum_rang_3m": 143
+   "momentum_rang_3m": 145
   },
   "UPM.HE": {
    "datum": "2026-12-03",
@@ -2908,7 +2948,7 @@
    "perf_12m_pct": -3.73,
    "signale": [],
    "name": "UPM-Kymmene",
-   "momentum_rang_3m": 127
+   "momentum_rang_3m": 129
   },
   "PSA": {
    "datum": "2026-12-02",
@@ -2950,7 +2990,7 @@
     "KURS_UEBER_50T"
    ],
    "name": "SBA Communications",
-   "momentum_rang_3m": 116
+   "momentum_rang_3m": 118
   },
   "IBE.MC": {
    "datum": "2026-12-03",
