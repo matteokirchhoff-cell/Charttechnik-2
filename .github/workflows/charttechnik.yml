@@ -4,8 +4,8 @@ on:
   schedule:
     # Mo–Fr 22:15 UTC (nach US-Börsenschluss, 23:15 Uhr Berlin im Winter)
     - cron: "15 22 * * 1-5"
-    # Mo–Fr 16:45 UTC (nach Xetra-Schluss) für frische Europa-Werte
-    - cron: "45 16 * * 1-5"
+    # Mo–Fr 15:20 UTC (16:20 Uhr Berlin im Winter), damit der Tagescheck um 16:50 Uhr frische Europa-Werte hat
+    - cron: "20 15 * * 1-5"
   workflow_dispatch:
 
 permissions:
