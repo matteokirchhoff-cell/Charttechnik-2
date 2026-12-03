@@ -12,7 +12,7 @@ from datetime import datetime, timezone
 import pandas as pd
 
 SHEET_CSV = ("https://docs.google.com/spreadsheets/d/"
-             "1SqsnypMA8kg_Xu3aR_E7gJG4wpq1kYaL3yfcriM7Zyc/export?format=csv")
+             "1S__fe_c472tY_zBE7kN3PDQ9KhB-mHDusBbu_udI7Vo/export?format=csv")
 
 
 def norm(s):
