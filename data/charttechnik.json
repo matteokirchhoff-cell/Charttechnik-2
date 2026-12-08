@@ -1,5 +1,5 @@
 {
- "erstellt_utc": "2026-12-08T04:29:12Z",
+ "erstellt_utc": "2026-12-08T07:41:55Z",
  "watchlist_quelle": "Google Sheet",
  "anzahl_titel": 149,
  "ohne_daten": [],
@@ -148,24 +148,24 @@
    "momentum_rang_3m": 13
   },
   "AZN.L": {
-   "datum": "2026-12-04",
-   "kurs": 14568.0,
-   "kurs_vortag": 14350.0,
-   "sma50": 13187.28,
-   "sma200": 13386.1,
-   "abstand_sma50_pct": 10.47,
-   "abstand_sma200_pct": 8.83,
+   "datum": "2026-12-08",
+   "kurs": 14498.0,
+   "kurs_vortag": 14568.0,
+   "sma50": 13227.4,
+   "sma200": 13381.87,
+   "abstand_sma50_pct": 9.61,
+   "abstand_sma200_pct": 8.34,
    "sma50_ueber_sma200": false,
-   "rsi14": 69.1,
+   "rsi14": 66.9,
    "hoch_52w": 15540.97,
    "tief_52w": 11460.0,
-   "perf_1m_pct": 3.75,
-   "perf_3m_pct": 22.67,
-   "perf_6m_pct": 8.21,
-   "perf_12m_pct": 7.2,
+   "perf_1m_pct": 4.08,
+   "perf_3m_pct": 24.45,
+   "perf_6m_pct": 6.78,
+   "perf_12m_pct": 6.79,
    "signale": [],
    "name": "AstraZeneca",
-   "momentum_rang_3m": 8
+   "momentum_rang_3m": 6
   },
   "CS.PA": {
    "datum": "2026-12-04",
@@ -1335,7 +1335,7 @@
    "perf_12m_pct": 26.6,
    "signale": [],
    "name": "Costco",
-   "momentum_rang_3m": 6
+   "momentum_rang_3m": 7
   },
   "CL": {
    "datum": "2026-12-07",
@@ -1850,7 +1850,7 @@
    "perf_12m_pct": 45.21,
    "signale": [],
    "name": "Amgen",
-   "momentum_rang_3m": 7
+   "momentum_rang_3m": 8
   },
   "DHR": {
    "datum": "2026-12-07",
