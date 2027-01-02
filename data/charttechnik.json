@@ -1,10 +1,9 @@
 {
- "erstellt_utc": "2027-01-01T21:44:19Z",
+ "erstellt_utc": "2027-01-02T02:41:43Z",
  "watchlist_quelle": "Google Sheet",
- "anzahl_titel": 147,
+ "anzahl_titel": 148,
  "ohne_daten": [
-  "REC.MI",
-  "MCHP"
+  "REC.MI"
  ],
  "unbekannte_namen_im_sheet": [],
  "titel": {
@@ -110,7 +109,7 @@
    "perf_12m_pct": -10.14,
    "signale": [],
    "name": "Alphabet",
-   "momentum_rang_3m": 138
+   "momentum_rang_3m": 139
   },
   "ASML.AS": {
    "datum": "2026-12-31",
@@ -130,7 +129,7 @@
    "perf_12m_pct": 23.42,
    "signale": [],
    "name": "ASML",
-   "momentum_rang_3m": 142
+   "momentum_rang_3m": 143
   },
   "ASSA-B.ST": {
    "datum": "2026-12-30",
@@ -494,7 +493,7 @@
    "perf_12m_pct": 8.5,
    "signale": [],
    "name": "KLA",
-   "momentum_rang_3m": 146
+   "momentum_rang_3m": 147
   },
   "KNEBV.HE": {
    "datum": "2026-12-30",
@@ -738,7 +737,7 @@
    "perf_12m_pct": -1.22,
    "signale": [],
    "name": "Schneider Electric",
-   "momentum_rang_3m": 141
+   "momentum_rang_3m": 142
   },
   "SHL.DE": {
    "datum": "2026-12-30",
@@ -1173,7 +1172,7 @@
     "NEUES_52W_TIEF"
    ],
    "name": "Lennar A",
-   "momentum_rang_3m": 144
+   "momentum_rang_3m": 145
   },
   "MC.PA": {
    "datum": "2026-12-31",
@@ -1253,7 +1252,7 @@
    "perf_12m_pct": -32.53,
    "signale": [],
    "name": "Moncler",
-   "momentum_rang_3m": 140
+   "momentum_rang_3m": 141
   },
   "NXT.L": {
    "datum": "2026-12-31",
@@ -2184,7 +2183,7 @@
    "perf_12m_pct": -0.84,
    "signale": [],
    "name": "Caterpillar",
-   "momentum_rang_3m": 145
+   "momentum_rang_3m": 146
   },
   "CTAS": {
    "datum": "2026-12-31",
@@ -2264,7 +2263,7 @@
    "perf_12m_pct": 2.29,
    "signale": [],
    "name": "Eaton",
-   "momentum_rang_3m": 143
+   "momentum_rang_3m": 144
   },
   "EXPN.L": {
    "datum": "2026-12-31",
@@ -2426,7 +2425,7 @@
    "perf_12m_pct": -1.96,
    "signale": [],
    "name": "Trane Technologies",
-   "momentum_rang_3m": 139
+   "momentum_rang_3m": 140
   },
   "DG.PA": {
    "datum": "2026-12-31",
@@ -2589,7 +2588,7 @@
    "perf_12m_pct": 10.66,
    "signale": [],
    "name": "Applied Materials",
-   "momentum_rang_3m": 147
+   "momentum_rang_3m": 148
   },
   "AVGO": {
    "datum": "2026-12-31",
@@ -2650,6 +2649,26 @@
    "signale": [],
    "name": "Logitech",
    "momentum_rang_3m": 100
+  },
+  "MCHP": {
+   "datum": "2026-12-31",
+   "kurs": 65.04,
+   "kurs_vortag": 65.9,
+   "sma50": 64.82,
+   "sma200": 76.46,
+   "abstand_sma50_pct": 0.33,
+   "abstand_sma200_pct": -14.93,
+   "sma50_ueber_sma200": false,
+   "rsi14": 52.4,
+   "hoch_52w": 101.26,
+   "tief_52w": 54.98,
+   "perf_1m_pct": 0.96,
+   "perf_3m_pct": -16.46,
+   "perf_6m_pct": -22.05,
+   "perf_12m_pct": 3.11,
+   "signale": [],
+   "name": "Microchip Technology",
+   "momentum_rang_3m": 138
   },
   "QCOM": {
    "datum": "2026-12-31",
